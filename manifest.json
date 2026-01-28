@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Vinted Shipping Filter (IE/FR)",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.vinted.ie/*",
+    "https://www.vinted.fr/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Vinted Shipping Filter"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.vinted.ie/*",
+        "https://www.vinted.fr/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

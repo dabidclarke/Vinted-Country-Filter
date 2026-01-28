@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font: 14px system-ui; margin: 12px; width: 240px; }
+      label { display:block; margin: 8px 0; }
+      button { margin-top: 10px; width: 100%; }
+      small { color: #666; display:block; margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <strong>Show listings by postage:</strong>
+
+    <label><input type="radio" name="mode" value="ALL"> All</label>
+    <label><input type="radio" name="mode" value="IE"> Ireland-like (min postage ≈ 3.09)</label>
+    <label><input type="radio" name="mode" value="FR"> France-like (min postage ≈ 7.29)</label>
+
+    <button id="apply">Apply</button>
+    <small>Filtering runs as items load.</small>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
